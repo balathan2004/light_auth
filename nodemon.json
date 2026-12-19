@@ -1,0 +1,7 @@
+{
+  "watch": ["."],
+  "ext": "ts,json",
+  "ignore": ["node_modules", "dist", ".git"],
+  "exec": "tsx server.ts",
+  "delay": "300ms"
+}
